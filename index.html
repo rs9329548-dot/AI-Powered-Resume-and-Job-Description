@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Matcher</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="header">
+        <h1>AI-Powered Resume & Job Matcher</h1>
+        <p>Compare your resume against a job description to find your compatibility score.</p>
+    </header>
+
+    <main class="container">
+        <section class="input-section">
+            <div class="input-box">
+                <h2>1. Paste/Upload Resume Text</h2>
+                <textarea id="resume-input" placeholder="Paste your resume text here, or upload your file..."></textarea>
+                <button class="upload-btn">Upload Resume (PDF/DOCX)</button>
+            </div>
+
+            <div class="input-box">
+                <h2>2. Paste Job Description</h2>
+                <textarea id="jd-input" placeholder="Paste the job description text here..."></textarea>
+                <button class="clear-btn">Clear JD Text</button>
+            </div>
+        </section>
+
+        <section class="result-section">
+            <button id="match-button" class="match-btn">
+                <span class="btn-text">Calculate Match Score</span>
+            </button>
+            
+            <div id="score-output" class="score-card">
+                <h3>Match Score</h3>
+                <div class="score-value">
+                    <span id="score-number">--</span>
+                    <span class="percent-sign">%</span>
+                </div>
+                <p id="score-message">Enter text in both boxes and hit 'Calculate' to see your score.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 AI Matcher Demo</p>
+    </footer>
+    
+    <script src="app.js"></script> 
+</body>
+</html>
